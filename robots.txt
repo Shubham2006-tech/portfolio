@@ -1,0 +1,27 @@
+User-agent: *
+Allow: /portfolio/
+Allow: /portfolio/projects/
+Allow: /portfolio/css/
+Allow: /portfolio/js/
+Allow: /portfolio/site.webmanifest
+Allow: /portfolio/assets/favicon.svg
+Allow: /portfolio/assets/favicon-48x48.png
+Allow: /portfolio/assets/favicon-96x96.png
+Allow: /portfolio/assets/favicon-192x192.png
+Allow: /portfolio/assets/apple-touch-icon.png
+Allow: /portfolio/assets/shubham-sunil-pawar-it-support-engineer.webp
+Allow: /portfolio/assets/shubham-sunil-pawar-it-support-engineer.png
+Allow: /portfolio/assets/shubham-sunil-pawar-portfolio-preview.png
+Allow: /portfolio/assets/shubham-cutout.webp
+Allow: /portfolio/assets/shubham-cutout.png
+Allow: /portfolio/assets/og-image.png
+Allow: /portfolio/assets/projects/tarang-drishti-wifi-csi-person-detection.webp
+Allow: /portfolio/assets/projects/tarang-drishti-wifi-csi-person-detection.png
+Allow: /portfolio/assets/projects/tarang-drishti.webp
+Allow: /portfolio/assets/projects/tarang-drishti.png
+
+# Keep sensitive personal-ID certificate & private internship letters out of search indexes
+Disallow: /portfolio/assets/internships/
+Disallow: /portfolio/assets/certificates/microsoft-ncvet-soar-ai.jpg
+
+Sitemap: https://shubham2006-tech.github.io/portfolio/sitemap.xml

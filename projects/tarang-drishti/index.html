@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tarang Drishti — Wi-Fi CSI Person Detection | Shubham Sunil Pawar</title>
+  <meta name="description" content="Tarang Drishti by Shubham Sunil Pawar: multi-ESP32-S3 Wi-Fi CSI person detection without cameras or wearables. Avishkar Prize Winner, BAMU.">
+  <meta name="author" content="Shubham Sunil Pawar">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#101114">
+  <meta name="geo.region" content="IN-MH">
+  <meta name="geo.placename" content="Chhatrapati Sambhajinagar, Maharashtra, India">
+  <link rel="canonical" href="https://shubham2006-tech.github.io/portfolio/projects/tarang-drishti/">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:site_name" content="Shubham Sunil Pawar">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:type" content="article">
+  <meta property="article:author" content="https://shubham2006-tech.github.io/portfolio/">
+  <meta property="og:url" content="https://shubham2006-tech.github.io/portfolio/projects/tarang-drishti/">
+  <meta property="og:title" content="Tarang Drishti — Wi-Fi CSI Person Detection | Shubham Sunil Pawar">
+  <meta property="og:description" content="Contactless, camera-free indoor human presence detection using ESP32-S3 nodes and Wi-Fi Channel State Information (CSI). Avishkar Competition Prize Winner, BAMU.">
+  <meta property="og:image" content="https://shubham2006-tech.github.io/portfolio/assets/projects/tarang-drishti-wifi-csi-person-detection.png">
+  <meta property="og:image:secure_url" content="https://shubham2006-tech.github.io/portfolio/assets/projects/tarang-drishti-wifi-csi-person-detection.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1024">
+  <meta property="og:image:height" content="1536">
+  <meta property="og:image:alt" content="Tarang Drishti multi-ESP32 Wi-Fi CSI person detection architecture diagram by Shubham Sunil Pawar">
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Tarang Drishti — Wi-Fi CSI Person Detection | Shubham Sunil Pawar">
+  <meta name="twitter:description" content="Multi-ESP32 Wi-Fi CSI person detection system by Shubham Sunil Pawar. Prize winner at Avishkar competition, BAMU.">
+  <meta name="twitter:image" content="https://shubham2006-tech.github.io/portfolio/assets/projects/tarang-drishti-wifi-csi-person-detection.png">
+  <meta name="twitter:image:alt" content="Tarang Drishti multi-ESP32 Wi-Fi CSI person detection architecture diagram">
+
+  <!-- Favicons -->
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+  <link rel="icon" type="image/png" sizes="48x48" href="../../assets/favicon-48x48.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="../../assets/favicon-96x96.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="../../assets/favicon-192x192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../assets/apple-touch-icon.png">
+  <link rel="manifest" href="../../site.webmanifest">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://shubham2006-tech.github.io/portfolio/projects/tarang-drishti/#webpage",
+        "url": "https://shubham2006-tech.github.io/portfolio/projects/tarang-drishti/",
+        "name": "Tarang Drishti — Wi-Fi CSI Person Detection | Shubham Sunil Pawar",
+        "description": "Multi-ESP32-S3 Wi-Fi CSI person detection project by Shubham Sunil Pawar, recognized at the Avishkar competition, BAMU.",
+        "inLanguage": "en-IN",
+        "isPartOf": {
+          "@id": "https://shubham2006-tech.github.io/portfolio/#website"
+        },
+        "breadcrumb": {
+          "@id": "https://shubham2006-tech.github.io/portfolio/projects/tarang-drishti/#breadcrumb"
+        },
+        "mainEntity": {
+          "@id": "https://shubham2006-tech.github.io/portfolio/projects/tarang-drishti/#project"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://shubham2006-tech.github.io/portfolio/projects/tarang-drishti/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Shubham Sunil Pawar",
+            "item": "https://shubham2006-tech.github.io/portfolio/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Projects",
+            "item": "https://shubham2006-tech.github.io/portfolio/#projects"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Tarang Drishti — Wi-Fi CSI Person Detection",
+            "item": "https://shubham2006-tech.github.io/portfolio/projects/tarang-drishti/"
+          }
+        ]
+      },
+      {
+        "@type": "CreativeWork",
+        "@id": "https://shubham2006-tech.github.io/portfolio/projects/tarang-drishti/#project",
+        "name": "Tarang Drishti — Wi-Fi CSI Person Detection",
+        "url": "https://shubham2006-tech.github.io/portfolio/projects/tarang-drishti/",
+        "headline": "Multi-ESP32 Wi-Fi CSI Person Detection & 3D Human Sensing Concept",
+        "description": "A contactless networking project using ESP32-S3 nodes and Wi-Fi Channel State Information (CSI) analysis to detect human presence without cameras or wearables. Recognized as a prize winner at the Avishkar competition, BAMU, Chhatrapati Sambhajinagar.",
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://shubham2006-tech.github.io/portfolio/assets/projects/tarang-drishti-wifi-csi-person-detection.png",
+          "width": 1024,
+          "height": 1536,
+          "caption": "Tarang Drishti multi-ESP32 Wi-Fi CSI person detection architecture diagram"
+        },
+        "author": {
+          "@id": "https://shubham2006-tech.github.io/portfolio/#person"
+        },
+        "creator": {
+          "@id": "https://shubham2006-tech.github.io/portfolio/#person"
+        },
+        "award": "Avishkar Competition Prize Winner — BAMU, Chhatrapati Sambhajinagar",
+        "inLanguage": "en-IN",
+        "keywords": [
+          "Tarang Drishti",
+          "Wi-Fi CSI",
+          "Channel State Information",
+          "ESP32-S3",
+          "Person Detection",
+          "Contactless Sensing",
+          "Networking Project",
+          "Avishkar BAMU",
+          "Shubham Sunil Pawar"
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="ambient-bg" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <nav class="nav" aria-label="Primary navigation">
+      <a class="brand" href="../../" aria-label="Shubham Sunil Pawar — Portfolio Home">
+        <span class="brand-mark" aria-hidden="true">SP</span>
+        <span class="brand-text">Shubham Pawar</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="../../#about">About</a></li>
+        <li><a href="../../#skills">Skills</a></li>
+        <li><a href="../../#experience">Experience</a></li>
+        <li><a href="../../#projects" class="active">Projects</a></li>
+        <li><a href="../../#certifications">Certifications</a></li>
+        <li><a href="../../#education">Education</a></li>
+        <li><a href="../../#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content" class="proj-page-main">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="../../">Shubham Sunil Pawar</a></li>
+          <li><a href="../../#projects">Projects</a></li>
+          <li aria-current="page">Tarang Drishti</li>
+        </ol>
+      </nav>
+
+      <header class="pv-hero">
+        <div>
+          <div class="pv-badges">
+            <span class="badge-accent">Avishkar Competition Prize Winner · BAMU</span>
+            <span class="badge-muted">Networking &amp; Sensing · Featured Project</span>
+          </div>
+          <h1>Tarang Drishti — Wi-Fi CSI Person Detection</h1>
+          <p class="pv-subtitle">
+            Multi-ESP32 Wi-Fi sensing project by <strong>Shubham Sunil Pawar</strong> (Shubham Pawar) for contactless, camera-free human presence detection and spatial visualization using Channel State Information (CSI).
+          </p>
+          <ul class="tags" aria-label="Technologies used">
+            <li>Wi-Fi CSI</li>
+            <li>ESP32-S3</li>
+            <li>Networking</li>
+            <li>Signal Analysis</li>
+          </ul>
+          <div class="proj-page-actions">
+            <a class="btn btn-secondary btn-sm" href="../../#projects">← Back to Portfolio Projects</a>
+            <a class="btn btn-ghost btn-sm" href="../../#contact">Discuss This Project</a>
+          </div>
+        </div>
+
+        <figure class="proj-page-figure">
+          <div class="project-media project-media-real">
+            <picture>
+              <source srcset="../../assets/projects/tarang-drishti-wifi-csi-person-detection.webp" type="image/webp">
+              <img
+                src="../../assets/projects/tarang-drishti-wifi-csi-person-detection.png"
+                alt="Tarang Drishti multi-ESP32 Wi-Fi CSI person detection architecture diagram showing a Wi-Fi router, three ESP32-S3 nodes, 3D human sensing volume, and real-time visualization"
+                width="1024"
+                height="1536"
+                fetchpriority="high"
+                decoding="async"
+              >
+            </picture>
+          </div>
+          <figcaption class="pv-media-caption">Tarang Drishti concept &amp; multi-ESP32 Wi-Fi sensing architecture diagram.</figcaption>
+        </figure>
+      </header>
+
+      <div class="pv-sections">
+        <section class="pv-section">
+          <h2>Overview &amp; Introduction</h2>
+          <p>
+            Tarang Drishti is a networking and wireless sensing project that detects human presence by analysing changes in Wi-Fi Channel State Information (CSI). Rather than relying on cameras, infrared sensors, or wearables, the concept reads how human movement disturbs indoor radio-frequency signals between a Wi-Fi router and ESP32-S3 receivers.
+          </p>
+        </section>
+
+        <section class="pv-two-col">
+          <div class="pv-panel">
+            <h2>Problem Statement &amp; Purpose</h2>
+            <p>
+              Conventional presence detection approaches typically depend on optical cameras—raising privacy concerns in indoor environments—or wearable tags that users must carry. Exploring standard Wi-Fi infrastructure enables contactless sensing without visual recording.
+            </p>
+          </div>
+          <div class="pv-panel">
+            <h2>Objectives</h2>
+            <ul class="pv-list pv-list-single">
+              <li>Detect human presence indoors using ambient Wi-Fi Channel State Information (CSI).</li>
+              <li>Eliminate the need for cameras or wearable devices for privacy-first sensing.</li>
+              <li>Use multiple ESP32 nodes alongside a standard Wi-Fi router for spatial sensing coverage.</li>
+              <li>Present signal-derived presence information through a clear real-time visualization concept.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="pv-section">
+          <h2>How It Works &amp; Architecture Workflow</h2>
+          <p>
+            Indoor Wi-Fi signals travel from a router across multiple paths before reaching receiver nodes. When a person enters or moves through the room, their body alters those multipath signal characteristics. By capturing CSI data across three spatially separated ESP32-S3 nodes positioned around the area and analysing the resulting disturbance, the system identifies presence and maps sensing intensity in a visualization view.
+          </p>
+          <div class="pv-workflow">
+            <div class="pv-step">
+              <span class="pv-step-num">STEP 01</span>
+              <strong>Wi-Fi Router</strong>
+              <p>Transmits standard indoor wireless signals across the monitored room.</p>
+            </div>
+            <div class="pv-step">
+              <span class="pv-step-num">STEP 02</span>
+              <strong>3 × ESP32-S3 Nodes</strong>
+              <p>Three receiver nodes (ESP32-1, ESP32-2, ESP32-3) capture Wi-Fi CSI disturbance from multiple angles.</p>
+            </div>
+            <div class="pv-step">
+              <span class="pv-step-num">STEP 03</span>
+              <strong>CSI Signal Analysis</strong>
+              <p>Changes in channel state characteristics caused by human movement are analysed to distinguish disturbance patterns.</p>
+            </div>
+            <div class="pv-step">
+              <span class="pv-step-num">STEP 04</span>
+              <strong>3D Sensing &amp; Visualization</strong>
+              <p>Processed sensing output is represented as spatial presence intensity in a real-time visualization display.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="pv-section">
+          <h2>Technologies, Hardware &amp; Tools</h2>
+          <div class="pv-tech-grid">
+            <div class="pv-tech-card">
+              <span class="pv-tech-label">Hardware</span>
+              <ul>
+                <li>ESP32-S3</li>
+                <li>Multi-node setup (3 × ESP32)</li>
+                <li>Wi-Fi Router</li>
+              </ul>
+            </div>
+            <div class="pv-tech-card">
+              <span class="pv-tech-label">Networking &amp; Sensing</span>
+              <ul>
+                <li>Wi-Fi CSI (Channel State Information)</li>
+                <li>802.11 RF Multipath Concept</li>
+              </ul>
+            </div>
+            <div class="pv-tech-card">
+              <span class="pv-tech-label">Software Focus</span>
+              <ul>
+                <li>Signal Analysis</li>
+                <li>Real-Time Visualization</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="pv-section">
+          <h2>Key Features &amp; Functionalities</h2>
+          <ul class="pv-list">
+            <li>Camera-free, contactless human presence detection</li>
+            <li>No wearables or carried tags required</li>
+            <li>Uses Wi-Fi Channel State Information (CSI) rather than visual video feeds</li>
+            <li>Multi-ESP32 node topology (ESP32-1, ESP32-2, ESP32-3) around the sensing zone</li>
+            <li>Spatial intensity representation aimed at 3D human sensing visualization</li>
+          </ul>
+        </section>
+
+        <section class="pv-section">
+          <h2>Implementation Details</h2>
+          <p>
+            Built around the ESP32-S3 hardware platform paired with a standard Wi-Fi router to capture CSI frames across indoor space. The concept diagram illustrates a three-receiver room layout feeding a signal analysis stage and visualization output.
+          </p>
+        </section>
+
+        <section class="pv-section pv-outcome-box">
+          <h2>Outcomes &amp; Recognition</h2>
+          <ul class="pv-list pv-list-single">
+            <li>Earned prize recognition at the Avishkar competition, BAMU, Chhatrapati Sambhajinagar.</li>
+            <li>Demonstrated practical integration of computer networking concepts with applied software and embedded hardware.</li>
+          </ul>
+        </section>
+
+        <section class="pv-section">
+          <h2>Future Improvements &amp; Scope</h2>
+          <ul class="pv-list pv-list-single">
+            <li>Refine multi-node calibration and environmental robustness across different room layouts.</li>
+            <li>Explore richer 3D visualization and real-time classification capabilities using collected CSI datasets.</li>
+          </ul>
+        </section>
+
+        <section class="pv-section author-identity-card" aria-labelledby="author-identity-heading">
+          <div class="author-identity-photo">
+            <picture>
+              <source srcset="../../assets/shubham-sunil-pawar-it-support-engineer.webp" type="image/webp">
+              <img
+                src="../../assets/shubham-sunil-pawar-it-support-engineer.png"
+                alt="Professional photograph of Shubham Sunil Pawar — IT Support Engineer, Network Technician, and Full Stack Developer"
+                width="960"
+                height="1280"
+                loading="lazy"
+                decoding="async"
+              >
+            </picture>
+          </div>
+          <div class="author-identity-body">
+            <span class="author-identity-kicker">Project Author</span>
+            <h2 id="author-identity-heading">Shubham Sunil Pawar (Shubham Pawar)</h2>
+            <p>IT Support Engineer, Network Technician (Cisco CCNA in training), and Full Stack Developer based in Chhatrapati Sambhajinagar, Maharashtra, India. Currently pursuing B.Sc. Computer Science at Deogiri Institute of Technology and Management Studies.</p>
+            <div class="author-identity-links">
+              <a href="../../">Official Portfolio</a>
+              <a href="https://github.com/shubham2006-tech" target="_blank" rel="noopener noreferrer">GitHub (shubham2006-tech)</a>
+              <a href="https://www.linkedin.com/in/shubham-pawar-61a67a387" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="mailto:pawarshubhamsunil17@gmail.com">pawarshubhamsunil17@gmail.com</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="pv-section proj-more-section" aria-labelledby="more-projects-heading">
+          <h2 id="more-projects-heading">More Projects by Shubham Sunil Pawar</h2>
+          <div class="proj-nav-grid">
+            <a class="proj-nav-card" href="../smart-billing-software/">
+              <span class="project-category">Desktop Application</span>
+              <strong>Smart Billing Software</strong>
+              <p>Python &amp; SQLite desktop billing app with GST invoicing, inventory, and sales tracking.</p>
+            </a>
+            <a class="proj-nav-card" href="../sugarcane-factory-management-system/">
+              <span class="project-category">Web Application</span>
+              <strong>Sugarcane Factory Management System</strong>
+              <p>PHP &amp; MySQL web platform for registration, payment records, and reporting workflows.</p>
+            </a>
+            <a class="proj-nav-card" href="../shopmate-billing-system/">
+              <span class="project-category">Mobile Application</span>
+              <strong>ShopMate Billing System</strong>
+              <p>JavaScript, Cordova &amp; SQLite mobile billing app for invoicing and customer management.</p>
+            </a>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark brand-mark-sm" aria-hidden="true">SP</span>
+        <p>&copy; 2026 Shubham Sunil Pawar (Shubham Pawar) · Chhatrapati Sambhajinagar, Maharashtra, India</p>
+      </div>
+      <div class="footer-links">
+        <a href="../../">Portfolio Home</a>
+        <a href="../../assets/Shubham_Pawar_Resume.pdf" download>Resume</a>
+        <a href="https://www.linkedin.com/in/shubham-pawar-61a67a387" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/shubham2006-tech" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      var h = document.querySelector(".site-header");
+      var t = document.querySelector(".nav-toggle");
+      var l = document.getElementById("nav-links");
+      if (h) window.addEventListener("scroll", function () { h.classList.toggle("scrolled", window.scrollY > 30); }, { passive: true });
+      if (t && l) {
+        t.addEventListener("click", function () {
+          var open = t.getAttribute("aria-expanded") !== "true";
+          t.setAttribute("aria-expanded", String(open));
+          l.classList.toggle("open", open);
+        });
+        document.addEventListener("keydown", function (e) {
+          if (e.key === "Escape") { t.setAttribute("aria-expanded", "false"); l.classList.remove("open"); }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://shubham2006-tech.github.io/portfolio/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <image:image>
+      <image:loc>https://shubham2006-tech.github.io/portfolio/assets/shubham-sunil-pawar-it-support-engineer.png</image:loc>
+      <image:title>Shubham Sunil Pawar — IT Support Engineer, Network Technician &amp; Full Stack Developer</image:title>
+      <image:caption>Professional photograph of Shubham Sunil Pawar (Shubham Pawar) from Chhatrapati Sambhajinagar, Maharashtra, India</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://shubham2006-tech.github.io/portfolio/assets/shubham-sunil-pawar-portfolio-preview.png</image:loc>
+      <image:title>Shubham Sunil Pawar Official Portfolio Preview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://shubham2006-tech.github.io/portfolio/assets/projects/tarang-drishti-wifi-csi-person-detection.png</image:loc>
+      <image:title>Tarang Drishti — Wi-Fi CSI Person Detection Architecture</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shubham2006-tech.github.io/portfolio/projects/tarang-drishti/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <image:image>
+      <image:loc>https://shubham2006-tech.github.io/portfolio/assets/projects/tarang-drishti-wifi-csi-person-detection.png</image:loc>
+      <image:title>Tarang Drishti — Multi-ESP32 Wi-Fi CSI Person Detection Diagram</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://shubham2006-tech.github.io/portfolio/projects/smart-billing-software/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://shubham2006-tech.github.io/portfolio/projects/sugarcane-factory-management-system/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://shubham2006-tech.github.io/portfolio/projects/shopmate-billing-system/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+</urlset>

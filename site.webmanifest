@@ -1,0 +1,33 @@
+{
+  "name": "Shubham Sunil Pawar — Portfolio",
+  "short_name": "Shubham Pawar",
+  "description": "Official portfolio website of Shubham Sunil Pawar — IT Support Engineer, Network Technician, and Full Stack Developer in Chhatrapati Sambhajinagar, Maharashtra, India.",
+  "lang": "en-IN",
+  "start_url": "/portfolio/",
+  "scope": "/portfolio/",
+  "display": "standalone",
+  "background_color": "#101114",
+  "theme_color": "#101114",
+  "icons": [
+    {
+      "src": "assets/favicon-48x48.png",
+      "sizes": "48x48",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/favicon-96x96.png",
+      "sizes": "96x96",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/favicon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
